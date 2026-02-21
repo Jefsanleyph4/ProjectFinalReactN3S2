@@ -1,0 +1,52 @@
+/* ===== GLOBAL ===== */
+body {
+  background-color: #f8f9fa;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+/* ===== SEARCH & FILTER ===== */
+.form-control,
+.form-select {
+  height: 48px;
+  font-size: 1rem;
+}
+
+/* ===== BOOK CARD ===== */
+.book-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 12px;
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.book-card img {
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.book-card .card-title {
+  font-weight: 600;
+}
+
+/* ===== DETAILS PAGE ===== */
+.details-card img {
+  max-height: 350px;
+  object-fit: cover;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+  border-radius: 20px;
+  padding: 6px 16px;
+}
